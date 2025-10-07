@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+@import url("https://fonts.googleapis.com/css2?family=Knewave&display=swap");
+@font-face {
+  font-family: "OpenSans";
+  src: url(fonts/open-sans.regular.ttf);
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #eeeeee;
+}
+.card {
+  background-color: white;
+  position: relative;
+}
+
+.food-name {
+  margin-left: 24px;
+  margin-top: 32px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 24px;
+}
+
+.alergies {
+  margin: 24px 24px 0px 24px;
+  color: #6e798c;
+  font-family: "OpenSans";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+}
+.item-image {
+  object-fit: cover;
+  width: 360px;
+  height: 216px;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  background-color: white;
+  top: 16px;
+  left: 304px;
+  border-radius: 16px;
+}
+
+.pizzatime {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+}
+
+.pepperoni {
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+}
+
+.tortellini {
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+}
+
+.cake {
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+}
+
+button {
+  width: 114px;
+  height: 44px;
+  background-color: #2ecc71;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 24px;
+  font-family: "Knewave", system-ui;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.price h2 {
+  font-family: "Knewave", system-ui;
+  font-size: 28px;
+  font-weight: 400;
+  color: #081f32;
+}
+
+.price h3 {
+  text-decoration: line-through;
+  color: #f8593b;
+  font-size: 20px;
+  font-weight: 400;
+  padding-right: 32px;
+}
+.calories {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 312px;
+  height: 12px;
+  margin: 24px 24px 0px 24px;
+  color: #a5adbb;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.headicon {
+  display: flex;
+  justify-content: space-between;
+}
+
+.alergies-icon {
+  display: flex;
+  margin-top: 34px;
+  margin-right: 24px;
+  gap: 9px;
+}
+
+.wheat {
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  background-color: #ffc22b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.leaf {
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  background-color: #2ecc71;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
